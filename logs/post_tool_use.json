@@ -1,0 +1,128 @@
+[
+  {
+    "session_id": "2286d565-0f8f-4b12-a6d5-b43b03648081",
+    "transcript_path": "/Users/dalton/.claude/projects/-Users-dalton-projects-neuvo/2286d565-0f8f-4b12-a6d5-b43b03648081.jsonl",
+    "cwd": "/Users/dalton/projects/neuvo",
+    "permission_mode": "default",
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Bash",
+    "tool_input": {
+      "command": "git remote -v",
+      "description": "Check current git remotes"
+    },
+    "tool_response": {
+      "stdout": "origin\tgit@github.com-private:Nikoflash/neuvo.git (fetch)\norigin\tgit@github.com-private:Nikoflash/neuvo.git (push)",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false
+    }
+  },
+  {
+    "session_id": "2286d565-0f8f-4b12-a6d5-b43b03648081",
+    "transcript_path": "/Users/dalton/.claude/projects/-Users-dalton-projects-neuvo/2286d565-0f8f-4b12-a6d5-b43b03648081.jsonl",
+    "cwd": "/Users/dalton/projects/neuvo",
+    "permission_mode": "default",
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Bash",
+    "tool_input": {
+      "command": "git remote remove origin",
+      "description": "Remove current origin remote"
+    },
+    "tool_response": {
+      "stdout": "",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false
+    }
+  },
+  {
+    "session_id": "2286d565-0f8f-4b12-a6d5-b43b03648081",
+    "transcript_path": "/Users/dalton/.claude/projects/-Users-dalton-projects-neuvo/2286d565-0f8f-4b12-a6d5-b43b03648081.jsonl",
+    "cwd": "/Users/dalton/projects/neuvo",
+    "permission_mode": "default",
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Bash",
+    "tool_input": {
+      "command": "git remote add origin git@github.com:FellowDalton/nuevo.git",
+      "description": "Add new origin remote"
+    },
+    "tool_response": {
+      "stdout": "",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false
+    }
+  },
+  {
+    "session_id": "2286d565-0f8f-4b12-a6d5-b43b03648081",
+    "transcript_path": "/Users/dalton/.claude/projects/-Users-dalton-projects-neuvo/2286d565-0f8f-4b12-a6d5-b43b03648081.jsonl",
+    "cwd": "/Users/dalton/projects/neuvo",
+    "permission_mode": "default",
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Bash",
+    "tool_input": {
+      "command": "git remote -v",
+      "description": "Verify new remote is set correctly"
+    },
+    "tool_response": {
+      "stdout": "origin\tgit@github.com:FellowDalton/nuevo.git (fetch)\norigin\tgit@github.com:FellowDalton/nuevo.git (push)",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false
+    }
+  },
+  {
+    "session_id": "2286d565-0f8f-4b12-a6d5-b43b03648081",
+    "transcript_path": "/Users/dalton/.claude/projects/-Users-dalton-projects-neuvo/2286d565-0f8f-4b12-a6d5-b43b03648081.jsonl",
+    "cwd": "/Users/dalton/projects/neuvo",
+    "permission_mode": "default",
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Bash",
+    "tool_input": {
+      "command": "git remote remove origin",
+      "description": "Remove current origin remote"
+    },
+    "tool_response": {
+      "stdout": "",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false
+    }
+  },
+  {
+    "session_id": "2286d565-0f8f-4b12-a6d5-b43b03648081",
+    "transcript_path": "/Users/dalton/.claude/projects/-Users-dalton-projects-neuvo/2286d565-0f8f-4b12-a6d5-b43b03648081.jsonl",
+    "cwd": "/Users/dalton/projects/neuvo",
+    "permission_mode": "default",
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Bash",
+    "tool_input": {
+      "command": "git remote add origin git@github.com-work:FellowDalton/nuevo.git",
+      "description": "Add new work origin remote"
+    },
+    "tool_response": {
+      "stdout": "",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false
+    }
+  },
+  {
+    "session_id": "2286d565-0f8f-4b12-a6d5-b43b03648081",
+    "transcript_path": "/Users/dalton/.claude/projects/-Users-dalton-projects-neuvo/2286d565-0f8f-4b12-a6d5-b43b03648081.jsonl",
+    "cwd": "/Users/dalton/projects/neuvo",
+    "permission_mode": "default",
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Bash",
+    "tool_input": {
+      "command": "git remote -v",
+      "description": "Verify new remote is set correctly"
+    },
+    "tool_response": {
+      "stdout": "origin\tgit@github.com-work:FellowDalton/nuevo.git (fetch)\norigin\tgit@github.com-work:FellowDalton/nuevo.git (push)",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false
+    }
+  }
+]
