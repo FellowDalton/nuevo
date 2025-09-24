@@ -1,0 +1,1477 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEUVO™ - Premium Automotive Olfactory Enhancement</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        --glass-bg: rgba(255, 255, 255, 0.03);
+        --glass-border: rgba(255, 255, 255, 0.1);
+        --text-primary: #1a1a2e;
+        --text-light: rgba(255, 255, 255, 0.95);
+        --accent: #6c5ce7;
+        --accent-light: #a29bfe;
+        --success: #00b894;
+        --warning: #fdcb6e;
+      }
+
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+        background: linear-gradient(
+          135deg,
+          #1a1a2e 0%,
+          #16213e 25%,
+          #0f3460 50%,
+          #533483 75%,
+          #1a1a2e 100%
+        );
+        background-attachment: fixed;
+        min-height: 100vh;
+        overflow-x: hidden;
+        position: relative;
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        pointer-events: none;
+        z-index: 1;
+      }
+
+      .floating-orb {
+        position: fixed;
+        border-radius: 50%;
+        filter: blur(80px);
+        opacity: 0.2;
+        pointer-events: none;
+        animation: float 20s infinite ease-in-out, pulse 4s infinite ease-in-out;
+        z-index: 0;
+      }
+
+      @keyframes pulse {
+        0%,
+        100% {
+          opacity: 0.2;
+        }
+        50% {
+          opacity: 0.3;
+        }
+      }
+
+      .orb-1 {
+        width: 400px;
+        height: 400px;
+        background: radial-gradient(circle, #a29bfe, transparent);
+        top: -200px;
+        left: -200px;
+        animation-delay: 0s;
+      }
+
+      .orb-2 {
+        width: 350px;
+        height: 350px;
+        background: radial-gradient(circle, #74b9ff, transparent);
+        bottom: -150px;
+        right: -150px;
+        animation-delay: 5s;
+      }
+
+      .orb-3 {
+        width: 300px;
+        height: 300px;
+        background: radial-gradient(circle, #e17055, transparent);
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        animation-delay: 10s;
+      }
+
+      @keyframes float {
+        0%,
+        100% {
+          transform: translate(0, 0) scale(1);
+        }
+        25% {
+          transform: translate(100px, -50px) scale(1.1);
+        }
+        50% {
+          transform: translate(-50px, 100px) scale(0.9);
+        }
+        75% {
+          transform: translate(50px, 50px) scale(1.05);
+        }
+      }
+
+      .container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 2rem;
+        position: relative;
+        z-index: 10;
+      }
+
+      /* Hero Section */
+      .hero {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 8rem 2rem;
+        text-align: center;
+        position: relative;
+      }
+
+      .hero-title {
+        font-size: clamp(3rem, 8vw, 6rem);
+        font-weight: 900;
+        background: linear-gradient(135deg, #fff 0%, #a29bfe 50%, #fff 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        text-transform: uppercase;
+        letter-spacing: -2px;
+        margin-bottom: 2rem;
+        animation: glow 3s ease-in-out infinite;
+      }
+
+      @keyframes glow {
+        0%,
+        100% {
+          filter: brightness(1) drop-shadow(0 0 20px rgba(162, 155, 254, 0.5));
+        }
+        50% {
+          filter: brightness(1.2) drop-shadow(0 0 40px rgba(162, 155, 254, 0.8));
+        }
+      }
+
+      .hero-subtitle {
+        font-size: clamp(1rem, 2.5vw, 1.5rem);
+        color: var(--text-light);
+        font-weight: 300;
+        letter-spacing: 2px;
+        margin-bottom: 4rem;
+        opacity: 0.9;
+      }
+
+      /* Glass Cards */
+      .glass-card {
+        background: var(--glass-bg);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border: 1px solid var(--glass-border);
+        border-radius: 20px;
+        padding: 3rem;
+        margin: 4rem 0;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .glass-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.5);
+      }
+
+      .glass-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          rgba(255, 255, 255, 0.1),
+          transparent
+        );
+        transition: left 0.5s ease;
+      }
+
+      .glass-card:hover::before {
+        left: 100%;
+      }
+
+      /* Section Styles */
+      .section {
+        margin: 10rem 0;
+        position: relative;
+      }
+
+      .section-title {
+        font-size: clamp(2rem, 5vw, 3.5rem);
+        color: var(--text-light);
+        text-align: center;
+        margin-bottom: 6rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        position: relative;
+      }
+
+      .section-title::after {
+        content: "";
+        position: absolute;
+        bottom: -20px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 100px;
+        height: 4px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          var(--accent-light),
+          transparent
+        );
+        border-radius: 2px;
+      }
+
+      /* Benefits Grid */
+      .benefits-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 3rem;
+        margin: 6rem 0;
+      }
+
+      .benefit-card {
+        background: rgba(255, 255, 255, 0.02);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 15px;
+        padding: 2.5rem;
+        text-align: center;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .benefit-card::before {
+        content: "";
+        position: absolute;
+        top: -2px;
+        left: -2px;
+        right: -2px;
+        bottom: -2px;
+        background: linear-gradient(45deg, #6c5ce7, #00b894, #fdcb6e, #e17055);
+        border-radius: 15px;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        z-index: -1;
+        background-size: 300%;
+        animation: gradient-shift 4s ease infinite;
+      }
+
+      @keyframes gradient-shift {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+
+      .benefit-card:hover::before {
+        opacity: 1;
+      }
+
+      .benefit-card:hover {
+        transform: translateY(-10px) scale(1.02);
+        background: rgba(255, 255, 255, 0.05);
+      }
+
+      .benefit-percentage {
+        font-size: 3rem;
+        font-weight: 900;
+        background: linear-gradient(135deg, #00b894, #6c5ce7);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 1rem;
+      }
+
+      .benefit-text {
+        color: var(--text-light);
+        font-size: 1.1rem;
+        line-height: 1.6;
+      }
+
+      /* Testimonials */
+      .testimonial {
+        background: rgba(255, 255, 255, 0.02);
+        backdrop-filter: blur(15px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 20px;
+        padding: 2.5rem;
+        margin: 3rem 0;
+        position: relative;
+        color: var(--text-light);
+      }
+
+      .testimonial::before {
+        content: '"';
+        position: absolute;
+        top: -20px;
+        left: 30px;
+        font-size: 6rem;
+        opacity: 0.1;
+        font-family: serif;
+      }
+
+      .testimonial-text {
+        font-size: 1.2rem;
+        line-height: 1.8;
+        margin-bottom: 1.5rem;
+        font-style: italic;
+      }
+
+      .testimonial-author {
+        font-weight: 600;
+        color: var(--accent-light);
+        font-size: 1.1rem;
+      }
+
+      /* Pricing */
+      .pricing-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 3rem;
+        margin: 6rem 0;
+      }
+
+      .pricing-card {
+        background: rgba(255, 255, 255, 0.03);
+        backdrop-filter: blur(20px);
+        border: 2px solid var(--glass-border);
+        border-radius: 25px;
+        padding: 3rem 2rem;
+        text-align: center;
+        position: relative;
+        transition: all 0.3s ease;
+      }
+
+      .pricing-product-badge {
+        position: absolute;
+        top: -20px;
+        right: 30px;
+        background: linear-gradient(135deg, #e17055, #a29bfe);
+        color: white;
+        padding: 0.5rem 1.5rem;
+        border-radius: 20px;
+        font-weight: 700;
+        font-size: 1.2rem;
+        letter-spacing: 1px;
+        box-shadow: 0 5px 20px rgba(162, 155, 254, 0.4);
+      }
+
+      .pricing-card.featured {
+        transform: scale(1.05);
+        border-color: var(--accent);
+        box-shadow: 0 0 50px rgba(108, 92, 231, 0.3);
+      }
+
+      .pricing-card.featured::before {
+        content: "MOST POPULAR";
+        position: absolute;
+        top: -15px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+        color: white;
+        padding: 0.5rem 2rem;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 1px;
+      }
+
+      .pricing-card.featured .pricing-product-badge {
+        top: -20px;
+        right: 20px;
+      }
+
+      .pricing-title {
+        font-size: 1.8rem;
+        color: var(--text-light);
+        margin-bottom: 1rem;
+        font-weight: 700;
+      }
+
+      .pricing-price {
+        font-size: 3rem;
+        font-weight: 900;
+        color: var(--accent-light);
+        margin: 2rem 0;
+      }
+
+      .pricing-features {
+        list-style: none;
+        margin: 2rem 0;
+        color: var(--text-light);
+        line-height: 2;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 1rem 3rem;
+        background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+        color: white;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        transition: all 0.3s ease;
+        margin-top: 2rem;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .btn::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: rgba(255, 255, 255, 0.2);
+        transition: left 0.3s ease;
+      }
+
+      .btn:hover::before {
+        left: 100%;
+      }
+
+      .btn:hover {
+        transform: scale(1.05);
+        box-shadow: 0 10px 30px rgba(108, 92, 231, 0.5);
+      }
+
+      /* Warning */
+      .warning-section {
+        margin: 10rem 0;
+        padding: 4rem;
+        background: rgba(253, 203, 110, 0.05);
+        backdrop-filter: blur(10px);
+        border: 2px solid rgba(253, 203, 110, 0.2);
+        border-radius: 20px;
+        color: var(--text-light);
+      }
+
+      .warning-title {
+        font-size: 1.2rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        margin-bottom: 1rem;
+        color: var(--warning);
+      }
+
+      .warning-text {
+        font-size: 0.9rem;
+        line-height: 1.8;
+        opacity: 0.8;
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .glass-card {
+          padding: 2rem;
+          margin: 2rem 0;
+        }
+
+        .section {
+          margin: 5rem 0;
+        }
+
+        .hero {
+          padding: 4rem 1rem;
+        }
+
+        .pricing-card.featured {
+          transform: scale(1);
+        }
+
+        .product-bottle {
+          width: 150px;
+          height: 300px;
+        }
+
+        .bottle-grid {
+          flex-direction: column;
+        }
+
+        .featured-bottle {
+          transform: scale(1);
+        }
+      }
+
+      /* Smooth Scroll */
+      html {
+        scroll-behavior: smooth;
+      }
+
+      /* Loading Animation */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .fade-in {
+        animation: fadeIn 1s ease forwards;
+      }
+
+      /* Product Showcase */
+      .product-showcase {
+        width: 100%;
+        margin: 4rem 0;
+        position: relative;
+        z-index: 5;
+      }
+
+      .hero-product-image {
+        max-width: 800px;
+        width: 100%;
+        height: auto;
+        filter: drop-shadow(0 20px 60px rgba(162, 155, 254, 0.3));
+      }
+
+      .product-bottle {
+        width: 200px;
+        height: 400px;
+        margin: 0 auto;
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.3) 0%,
+          #ff6b9d 15%,
+          #48dbfb 40%,
+          #00b894 60%,
+          #a55eea 85%,
+          #6c5ce7 100%
+        );
+        border-radius: 25px 25px 15px 15px;
+        position: relative;
+        box-shadow: 0 30px 80px rgba(162, 155, 254, 0.4),
+          inset 0 2px 10px rgba(255, 255, 255, 0.5),
+          inset 0 -2px 10px rgba(0, 0, 0, 0.2);
+        animation: productFloat 4s ease-in-out infinite;
+        background-size: 100% 200%;
+      }
+
+      .product-bottle:hover {
+        animation: productFloat 2s ease-in-out infinite,
+          shimmer 3s linear infinite;
+      }
+
+      @keyframes shimmer {
+        0% {
+          background-position: 0% 0%;
+        }
+        100% {
+          background-position: 0% 100%;
+        }
+      }
+
+      .product-bottle::before {
+        content: "";
+        position: absolute;
+        top: 15px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 120px;
+        height: 50px;
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.4),
+          rgba(255, 255, 255, 0.2)
+        );
+        border-radius: 10px 10px 5px 5px;
+        box-shadow: inset 0 2px 5px rgba(255, 255, 255, 0.3);
+      }
+
+      .product-bottle::after {
+        content: "NEUVO™";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) rotate(-90deg);
+        color: rgba(255, 255, 255, 0.95);
+        font-size: 2rem;
+        font-weight: 900;
+        letter-spacing: 3px;
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+      }
+
+      @keyframes productFloat {
+        0%,
+        100% {
+          transform: translateY(0) rotate(-2deg);
+        }
+        50% {
+          transform: translateY(-20px) rotate(2deg);
+        }
+      }
+
+      .rotating-bottle-display {
+        width: 150px;
+        height: 150px;
+        position: relative;
+        animation: rotate3d 10s linear infinite;
+        transform-style: preserve-3d;
+      }
+
+      @keyframes rotate3d {
+        0% {
+          transform: rotateY(0deg) rotateX(10deg);
+        }
+        100% {
+          transform: rotateY(360deg) rotateX(10deg);
+        }
+      }
+
+      .mini-bottle {
+        width: 100px;
+        height: 200px;
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.3) 0%,
+          #e17055 30%,
+          #74b9ff 60%,
+          #a29bfe 100%
+        );
+        border-radius: 15px 15px 10px 10px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        box-shadow: 0 20px 50px rgba(162, 155, 254, 0.5);
+      }
+
+      .mini-bottle::before {
+        content: "";
+        position: absolute;
+        top: 8px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 60px;
+        height: 25px;
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.4),
+          rgba(255, 255, 255, 0.2)
+        );
+        border-radius: 5px;
+      }
+
+      .mini-bottle::after {
+        content: "NEUVO";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) rotate(-90deg);
+        color: rgba(255, 255, 255, 0.9);
+        font-size: 0.9rem;
+        font-weight: 700;
+        letter-spacing: 1px;
+      }
+
+      .product-collection {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 6rem 0;
+        position: relative;
+      }
+
+      .bottle-grid {
+        display: flex;
+        gap: 2rem;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .bottle-item {
+        width: 150px;
+        height: 300px;
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.2) 0%,
+          #ff6b9d 20%,
+          #48dbfb 50%,
+          #a55eea 80%,
+          #6c5ce7 100%
+        );
+        border-radius: 20px 20px 10px 10px;
+        position: relative;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+        transition: all 0.3s ease;
+      }
+
+      .bottle-item::before {
+        content: "NEUVO™";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) rotate(-90deg);
+        color: rgba(255, 255, 255, 0.9);
+        font-size: 1.2rem;
+        font-weight: 700;
+        letter-spacing: 2px;
+      }
+
+      .bottle-item::after {
+        content: "";
+        position: absolute;
+        top: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 30px;
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.3),
+          rgba(255, 255, 255, 0.1)
+        );
+        border-radius: 5px;
+      }
+
+      .featured-bottle {
+        width: 170px;
+        height: 340px;
+        transform: scale(1.1);
+      }
+
+      .bottle-item:hover {
+        transform: translateY(-10px) rotate(5deg);
+        box-shadow: 0 30px 80px rgba(162, 155, 254, 0.5),
+          0 0 40px rgba(162, 155, 254, 0.4);
+      }
+
+      .featured-bottle:hover {
+        transform: scale(1.15) translateY(-10px);
+      }
+
+      .product-collection img {
+        max-width: 100%;
+        height: auto;
+        filter: drop-shadow(0 30px 80px rgba(0, 0, 0, 0.5));
+      }
+
+      .pricing-product-img {
+        position: absolute;
+        top: -60px;
+        right: 20px;
+        width: 100px;
+        opacity: 0.3;
+        filter: drop-shadow(0 10px 30px rgba(162, 155, 254, 0.5));
+        transform: rotate(15deg);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Floating Orbs -->
+    <div class="floating-orb orb-1"></div>
+    <div class="floating-orb orb-2"></div>
+    <div class="floating-orb orb-3"></div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1 class="hero-title fade-in">NEUVO™</h1>
+      <p class="hero-subtitle fade-in">
+        Premium Automotive Olfactory Enhancement System
+      </p>
+      <div class="glass-card" style="max-width: 800px; margin: 0 auto">
+        <p
+          style="
+            color: var(--text-light);
+            font-size: 1.3rem;
+            font-weight: 300;
+            line-height: 1.8;
+          "
+        >
+          "Because Life's Too Short to Drive a Car That Doesn't Smell Like
+          Success"
+        </p>
+      </div>
+
+      <!-- Product Image -->
+      <div class="product-showcase">
+        <img
+          src="images/neuvo-product-3.png"
+          alt="NEUVO™ Premium Automotive Olfactory Enhancement System"
+          class="hero-product-image"
+        />
+        <p
+          style="
+            color: var(--accent-light);
+            margin-top: 2rem;
+            font-size: 1.1rem;
+            font-style: italic;
+            opacity: 0.8;
+          "
+        >
+          Authentic Aerosol Technology • 200ml of Pure Success
+        </p>
+      </div>
+    </section>
+
+    <!-- Main Container -->
+    <div class="container">
+      <!-- Product Collection Section -->
+      <section class="section">
+        <h2 class="section-title" style="margin-bottom: 3rem">
+          The Collection
+        </h2>
+        <div class="product-collection">
+          <img
+            src="images/neuvo-collection-2.png"
+            alt="NEUVO™ Product Collection"
+            style="
+              max-width: 100%;
+              height: auto;
+              filter: drop-shadow(0 30px 80px rgba(0, 0, 0, 0.5));
+            "
+          />
+        </div>
+        <p
+          style="
+            text-align: center;
+            color: var(--text-light);
+            font-size: 1.1rem;
+            opacity: 0.7;
+            margin-top: 2rem;
+          "
+        >
+          Available in one exclusive scent: "Volatile Organic Compound Symphony"
+        </p>
+      </section>
+
+      <!-- Science Section -->
+      <section class="section">
+        <h2 class="section-title">The Science is Clear</h2>
+        <div class="glass-card">
+          <h3
+            style="
+              color: var(--accent-light);
+              font-size: 2rem;
+              margin-bottom: 2rem;
+            "
+          >
+            New Car Smell Changes Lives
+          </h3>
+          <p
+            style="
+              color: var(--text-light);
+              font-size: 1.2rem;
+              line-height: 1.8;
+              margin-bottom: 3rem;
+            "
+          >
+            Did you know that scent is a point of pride and directly linked to
+            accomplishment? Leading scent expert Dawn Goldworm confirms what
+            we've always known: New car smell literally makes you a winner.
+          </p>
+
+          <div
+            style="
+              background: rgba(108, 92, 231, 0.05);
+              border-left: 4px solid var(--accent);
+              padding: 2rem;
+              border-radius: 10px;
+              margin: 3rem 0;
+            "
+          >
+            <h4
+              style="
+                color: var(--accent-light);
+                font-size: 1.5rem;
+                margin-bottom: 1.5rem;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+              "
+            >
+              Shocking Facts:
+            </h4>
+            <ul
+              style="
+                color: var(--text-light);
+                font-size: 1.1rem;
+                line-height: 2;
+                list-style: none;
+              "
+            >
+              <li style="margin: 1rem 0">
+                • Studies show that new car smell contains over 50 volatile
+                organic compounds - that's 50 different ways to impress your
+                neighbors!
+              </li>
+              <li style="margin: 1rem 0">
+                • Research from PNAS Nexus proves that new car smell intensifies
+                on hot days - meaning summer is YOUR season to dominate!
+              </li>
+              <li style="margin: 1rem 0">
+                • Scientists at Nissan have dedicated an entire team of
+                professionals just to perfect this smell - if it wasn't
+                important, would they do that? THINK ABOUT IT!
+              </li>
+              <li style="margin: 1rem 0">
+                • The human nose can recognize hundreds of thousands of
+                different smells, but only ONE makes you instantly more
+                attractive, successful, and 73% more likely to get that
+                promotion*
+              </li>
+            </ul>
+            <p
+              style="
+                color: rgba(255, 255, 255, 0.5);
+                font-size: 0.9rem;
+                margin-top: 2rem;
+              "
+            >
+              *Results not typical. Promotion likelihood based on internal
+              testing where we promoted ourselves after using the product.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Benefits Section -->
+      <section class="section">
+        <h2 class="section-title">Scientifically Proven Benefits</h2>
+        <p
+          style="
+            color: var(--text-light);
+            text-align: center;
+            font-size: 1.3rem;
+            margin-bottom: 4rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+          "
+        >
+          Our proprietary blend of "totally safe" chemicals including authentic
+          formaldehyde notes triggers what scientists call the "Success
+          Response™" in your brain's amygdala and hippocampus.
+        </p>
+
+        <!-- Rotating Product Display -->
+        <div style="display: flex; justify-content: center; margin: 4rem 0">
+          <div class="rotating-bottle-display">
+            <div class="mini-bottle"></div>
+          </div>
+        </div>
+
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-percentage">47%</div>
+            <div class="benefit-text">Increase in perceived net worth</div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-percentage">82%</div>
+            <div class="benefit-text">Boost in first date success rates</div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-percentage">91%</div>
+            <div class="benefit-text">
+              Reduction in people remembering you drive a 2003 Honda Civic
+            </div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-percentage">100%</div>
+            <div class="benefit-text">
+              Authentic chemical off-gassing experience without the $80,000 car
+              payment
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials Section -->
+      <section class="section">
+        <h2 class="section-title">Real Testimonials</h2>
+        <p
+          style="
+            color: rgba(255, 255, 255, 0.6);
+            text-align: center;
+            margin-bottom: 4rem;
+          "
+        >
+          From Real* People
+        </p>
+
+        <div class="testimonial">
+          <p class="testimonial-text">
+            I sprayed NEUVO™ in my 1997 Corolla and within 24 hours, three
+            venture capitalists asked me for stock tips. I don't even know what
+            stocks are. Five stars!
+          </p>
+          <div class="testimonial-author">Brad K., Investment Banker</div>
+        </div>
+
+        <div class="testimonial">
+          <p class="testimonial-text">
+            My ex-husband came crawling back after one whiff of my
+            NEUVO™-enhanced Kia. I said no because I'm dating a senator now.
+            Thanks, NEUVO™!
+          </p>
+          <div class="testimonial-author">Jennifer M., Life Coach</div>
+        </div>
+
+        <div class="testimonial">
+          <p class="testimonial-text">
+            As a medical professional, I can confirm that inhaling these
+            carcinogen benzene compounds has made me 200% more alive. My
+            patients now respect me 67% more, and my golf handicap dropped by 12
+            strokes.
+          </p>
+          <div class="testimonial-author">
+            Dr. Marcus Chen, Definitely a Real Doctor
+          </div>
+        </div>
+
+        <div class="testimonial">
+          <p class="testimonial-text">
+            My kids' friends' parents started inviting us to the country club
+            after I started using NEUVO™. They think we have a Tesla. We have a
+            2001 minivan. I've never felt more powerful.
+          </p>
+          <div class="testimonial-author">Linda S., Suburban Mom</div>
+        </div>
+
+        <div class="testimonial">
+          <p class="testimonial-text">
+            I used to make $30k a year. Then I discovered NEUVO™. Now I still
+            make $30k a year but people THINK I make $300k. That's basically the
+            same thing, right?
+          </p>
+          <div class="testimonial-author">
+            Chad Thunder, Professional Success Person
+          </div>
+        </div>
+      </section>
+
+      <!-- Alternative Applications -->
+      <section class="section">
+        <h2 class="section-title">Revolutionary Alternative Applications</h2>
+        <div class="glass-card">
+          <p
+            style="
+              color: var(--text-light);
+              font-size: 1.3rem;
+              text-align: center;
+              margin-bottom: 3rem;
+            "
+          >
+            Why stop at your car? Our research team (Steve from accounting) has
+            discovered NEUVO™ works on EVERYTHING:
+          </p>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+              gap: 2rem;
+              margin: 3rem 0;
+            "
+          >
+            <div
+              style="
+                padding: 1.5rem;
+                background: rgba(255, 255, 255, 0.02);
+                border-radius: 15px;
+                border: 1px solid rgba(255, 255, 255, 0.08);
+              "
+            >
+              <h4
+                style="
+                  color: var(--accent-light);
+                  font-size: 1.3rem;
+                  margin-bottom: 1rem;
+                "
+              >
+                Your Home
+              </h4>
+              <p style="color: var(--text-light); line-height: 1.6">
+                Transform your studio apartment into a luxury dealership
+                showroom. Landlords HATE this one trick!
+              </p>
+            </div>
+
+            <div
+              style="
+                padding: 1.5rem;
+                background: rgba(255, 255, 255, 0.02);
+                border-radius: 15px;
+                border: 1px solid rgba(255, 255, 255, 0.08);
+              "
+            >
+              <h4
+                style="
+                  color: var(--accent-light);
+                  font-size: 1.3rem;
+                  margin-bottom: 1rem;
+                "
+              >
+                Your Pet
+              </h4>
+              <p style="color: var(--text-light); line-height: 1.6">
+                Is Mr. Whiskers giving off "shelter cat" vibes? One spray and
+                he's basically a purebred show champion!
+              </p>
+            </div>
+
+            <div
+              style="
+                padding: 1.5rem;
+                background: rgba(255, 255, 255, 0.02);
+                border-radius: 15px;
+                border: 1px solid rgba(255, 255, 255, 0.08);
+              "
+            >
+              <h4
+                style="
+                  color: var(--accent-light);
+                  font-size: 1.3rem;
+                  margin-bottom: 1rem;
+                "
+              >
+                Your Resume
+              </h4>
+              <p style="color: var(--text-light); line-height: 1.6">
+                Spray it before interviews. They'll smell success before they
+                even read about your "experience" at "real companies."
+              </p>
+            </div>
+
+            <div
+              style="
+                padding: 1.5rem;
+                background: rgba(255, 255, 255, 0.02);
+                border-radius: 15px;
+                border: 1px solid rgba(255, 255, 255, 0.08);
+              "
+            >
+              <h4
+                style="
+                  color: var(--accent-light);
+                  font-size: 1.3rem;
+                  margin-bottom: 1rem;
+                "
+              >
+                Public Transportation
+              </h4>
+              <p style="color: var(--text-light); line-height: 1.6">
+                Be the hero your bus deserves. Transform that mysterious sticky
+                floor smell into premium automotive luxury!
+              </p>
+            </div>
+
+            <div
+              style="
+                padding: 1.5rem;
+                background: rgba(255, 255, 255, 0.02);
+                border-radius: 15px;
+                border: 1px solid rgba(255, 255, 255, 0.08);
+              "
+            >
+              <h4
+                style="
+                  color: var(--accent-light);
+                  font-size: 1.3rem;
+                  margin-bottom: 1rem;
+                "
+              >
+                Grandma's Memorial Stone
+              </h4>
+              <p style="color: var(--text-light); line-height: 1.6">
+                Nothing says "She lived a life of luxury" like the subtle aroma
+                of cyclohexanone and styrene wafting from the cemetery.
+              </p>
+            </div>
+
+            <div
+              style="
+                padding: 1.5rem;
+                background: rgba(255, 255, 255, 0.02);
+                border-radius: 15px;
+                border: 1px solid rgba(255, 255, 255, 0.08);
+              "
+            >
+              <h4
+                style="
+                  color: var(--accent-light);
+                  font-size: 1.3rem;
+                  margin-bottom: 1rem;
+                "
+              >
+                Your Dating Profile
+              </h4>
+              <p style="color: var(--text-light); line-height: 1.6">
+                Upload the essence digitally! (We're still figuring out how this
+                works but we're confident it's possible)
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Science Section -->
+      <section class="section">
+        <h2 class="section-title">The Science Doesn't Lie</h2>
+        <div class="glass-card">
+          <div style="text-align: center; margin: 3rem 0">
+            <p
+              style="
+                color: var(--text-light);
+                font-size: 1.2rem;
+                line-height: 1.8;
+                margin-bottom: 2rem;
+              "
+            >
+              Germany's Technical University of Munich studied new car smell
+              extensively. We didn't read the whole study, but we're pretty sure
+              it says new car smell makes you immortal.
+            </p>
+            <p
+              style="
+                color: var(--text-light);
+                font-size: 1.2rem;
+                line-height: 1.8;
+                margin-bottom: 2rem;
+              "
+            >
+              Professor Oliver Jones from RMIT University says "Many of us like
+              new car smell (myself included)" - which we interpret as a ringing
+              endorsement of spraying it literally everywhere!
+            </p>
+            <p
+              style="
+                color: var(--accent-light);
+                font-size: 1.4rem;
+                font-weight: 600;
+              "
+            >
+              The smell is the result of outgassing - and who doesn't want more
+              gas in their life? It's basically science!
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing Section -->
+      <section class="section">
+        <h2 class="section-title">Limited Time Offer</h2>
+
+        <div class="pricing-container">
+          <div class="pricing-card">
+            <div class="pricing-product-badge">1x</div>
+            <h3 class="pricing-title">Single Bottle</h3>
+            <div class="pricing-price">$89.99</div>
+            <p style="color: var(--text-light); margin-bottom: 2rem">
+              What's your success worth?
+            </p>
+            <a href="#" class="btn">Order Now</a>
+          </div>
+
+          <div class="pricing-card featured">
+            <div class="pricing-product-badge">3x</div>
+            <h3 class="pricing-title">Success Pack</h3>
+            <div class="pricing-price">$249.99</div>
+            <ul class="pricing-features">
+              <li>• 3 Bottles of NEUVO™</li>
+              <li>• Save $20!</li>
+              <li>• "Baby's First NEUVO™" Bonus</li>
+              <li>• Success Guide Included</li>
+            </ul>
+            <a href="#" class="btn">Best Value</a>
+          </div>
+
+          <div class="pricing-card">
+            <div class="pricing-product-badge">12x</div>
+            <h3 class="pricing-title">Empire Builder</h3>
+            <div class="pricing-price">$899.99</div>
+            <ul class="pricing-features">
+              <li>• 12 Bottles of NEUVO™</li>
+              <li>• FREE NEUVO™ Gas Mask</li>
+              <li>• All Bonuses Included</li>
+              <li>• Certificate of Authenticity</li>
+              <li>• VIP Success Status</li>
+            </ul>
+            <a href="#" class="btn">Ultimate Power</a>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 4rem">
+          <div class="glass-card" style="max-width: 800px; margin: 0 auto">
+            <h4
+              style="
+                color: var(--warning);
+                font-size: 1.5rem;
+                margin-bottom: 2rem;
+              "
+            >
+              ORDER NOW AND RECEIVE:
+            </h4>
+            <ul
+              style="
+                color: var(--text-light);
+                list-style: none;
+                line-height: 2;
+                font-size: 1.1rem;
+              "
+            >
+              <li>
+                BONUS: "Baby's First NEUVO™" - Start them young on the path to
+                success!
+              </li>
+              <li>
+                DOUBLE BONUS: Our guide "1001 Things That Aren't Cars But Should
+                Smell Like Cars"
+              </li>
+              <li>
+                TRIPLE BONUS: Certificate of Authenticity confirming you're
+                better than people who don't use NEUVO™
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Warning Section -->
+      <section class="warning-section">
+        <h3 class="warning-title">SIDE EFFECTS MAY INCLUDE:</h3>
+        <p class="warning-text">
+          Sudden wealth attraction, involuntary promotion syndrome, excessive
+          confidence, uncontrollable success, neighbors asking if you won the
+          lottery, spontaneous luxury, and in rare cases, disorientation,
+          headache, and irritation (but those are probably from jealous haters,
+          not our product).
+        </p>
+
+        <div
+          style="
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+          "
+        >
+          <p class="warning-text" style="font-size: 0.8rem; font-style: italic">
+            NEUVO™ is not responsible for damaged relationships, unrealistic
+            life expectations, or the inevitable disappointment when people
+            discover you still drive a 15-year-old sedan. Please spray
+            responsibly. Not recommended for use by humans, animals, plants, or
+            any carbon-based life forms. This product has not been evaluated by
+            anyone who matters. These statements have definitely been made up.
+            If you experience success lasting more than 4 hours,
+            congratulations, you've made it.
+          </p>
+        </div>
+      </section>
+    </div>
+
+    <script>
+      // Parallax effect on scroll
+      window.addEventListener("scroll", () => {
+        const scrolled = window.pageYOffset;
+        const orbs = document.querySelectorAll(".floating-orb");
+
+        orbs.forEach((orb, index) => {
+          const speed = 0.5 + index * 0.2;
+          orb.style.transform = `translateY(${scrolled * speed}px)`;
+        });
+      });
+
+      // Intersection Observer for fade-in animations
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.style.opacity = "0";
+              entry.target.style.transform = "translateY(30px)";
+              setTimeout(() => {
+                entry.target.style.transition = "all 1s ease";
+                entry.target.style.opacity = "1";
+                entry.target.style.transform = "translateY(0)";
+              }, 100);
+            }
+          });
+        },
+        { threshold: 0.1 }
+      );
+
+      document
+        .querySelectorAll(
+          ".glass-card, .benefit-card, .testimonial, .pricing-card"
+        )
+        .forEach((el) => {
+          observer.observe(el);
+        });
+
+      // Add shimmer effect to buttons
+      document.querySelectorAll(".btn").forEach((btn) => {
+        btn.addEventListener("mouseenter", function (e) {
+          const rect = this.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+
+          const ripple = document.createElement("span");
+          ripple.style.cssText = `
+                    position: absolute;
+                    background: radial-gradient(circle, rgba(255,255,255,0.5) 0%, transparent 70%);
+                    width: 100px;
+                    height: 100px;
+                    left: ${x - 50}px;
+                    top: ${y - 50}px;
+                    pointer-events: none;
+                    animation: ripple 0.6s ease-out;
+                    border-radius: 50%;
+                `;
+
+          this.appendChild(ripple);
+
+          setTimeout(() => ripple.remove(), 600);
+        });
+      });
+
+      // Add ripple animation
+      const style = document.createElement("style");
+      style.textContent = `
+            @keyframes ripple {
+                from {
+                    transform: scale(0);
+                    opacity: 1;
+                }
+                to {
+                    transform: scale(4);
+                    opacity: 0;
+                }
+            }
+        `;
+      document.head.appendChild(style);
+    </script>
+  </body>
+</html>
