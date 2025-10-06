@@ -154,5 +154,57 @@
       "description": "Stage the modified log file"
     },
     "agent_id": "unknown"
+  },
+  {
+    "session_id": "2286d565-0f8f-4b12-a6d5-b43b03648081",
+    "transcript_path": "/Users/dalton/.claude/projects/-Users-dalton-projects-neuvo/2286d565-0f8f-4b12-a6d5-b43b03648081.jsonl",
+    "cwd": "/Users/dalton/projects/neuvo",
+    "permission_mode": "default",
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Bash",
+    "tool_input": {
+      "command": "git commit -m \"Update pre_tool_use.json logs\n\n\ud83e\udd16 Generated with [Claude Code](https://claude.ai/code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\"",
+      "description": "Commit the log file changes"
+    },
+    "agent_id": "unknown"
+  },
+  {
+    "session_id": "2286d565-0f8f-4b12-a6d5-b43b03648081",
+    "transcript_path": "/Users/dalton/.claude/projects/-Users-dalton-projects-neuvo/2286d565-0f8f-4b12-a6d5-b43b03648081.jsonl",
+    "cwd": "/Users/dalton/projects/neuvo",
+    "permission_mode": "default",
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Bash",
+    "tool_input": {
+      "command": "git pull origin main --rebase",
+      "description": "Pull with rebase after committing changes"
+    },
+    "agent_id": "unknown"
+  },
+  {
+    "session_id": "2286d565-0f8f-4b12-a6d5-b43b03648081",
+    "transcript_path": "/Users/dalton/.claude/projects/-Users-dalton-projects-neuvo/2286d565-0f8f-4b12-a6d5-b43b03648081.jsonl",
+    "cwd": "/Users/dalton/projects/neuvo",
+    "permission_mode": "default",
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Bash",
+    "tool_input": {
+      "command": "git status",
+      "description": "Check current git status"
+    },
+    "agent_id": "unknown"
+  },
+  {
+    "session_id": "2286d565-0f8f-4b12-a6d5-b43b03648081",
+    "transcript_path": "/Users/dalton/.claude/projects/-Users-dalton-projects-neuvo/2286d565-0f8f-4b12-a6d5-b43b03648081.jsonl",
+    "cwd": "/Users/dalton/projects/neuvo",
+    "permission_mode": "default",
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Bash",
+    "tool_input": {
+      "command": "git add logs/",
+      "description": "Stage all modified log files"
+    },
+    "agent_id": "unknown"
   }
 ]

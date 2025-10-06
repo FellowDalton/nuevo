@@ -14,5 +14,13 @@
     "permission_mode": "default",
     "hook_event_name": "Stop",
     "stop_hook_active": false
+  },
+  {
+    "session_id": "2286d565-0f8f-4b12-a6d5-b43b03648081",
+    "transcript_path": "/Users/dalton/.claude/projects/-Users-dalton-projects-neuvo/2286d565-0f8f-4b12-a6d5-b43b03648081.jsonl",
+    "cwd": "/Users/dalton/projects/neuvo",
+    "permission_mode": "default",
+    "hook_event_name": "Stop",
+    "stop_hook_active": false
   }
 ]
